@@ -1,0 +1,26 @@
+Code,Change,Acres
+11,No change (Developed),13153.5
+12,Developed to Farmland,41.4
+13,Developed to Forest,3.6
+14,Developed to Water,9.3
+15,Developed to Other,5.1
+21,Farmland to Developed,2578.4
+22,No change (Farmland),20819.5
+23,Farmland to Forest,31.8
+24,Farmland to Water,91.2
+25,Farmland to Other,121.9
+31,Forest to Developed,38.9
+32,Forest to Farmland,28.0
+33,No change (Forest),2369.2
+34,Forest to Water,0.9
+35,Forest to Other,7.3
+41,Water to Developed,14.2
+42,Water to Farmland,3.8
+43,Water to Forest,3.6
+44,No change (Water),205.3
+45,Water to Other,8.5
+51,Other to Developed,40.3
+52,Other to Farmland,75.4
+53,Other to Forest,1.8
+54,Other to Water,13.8
+55,No change (Other),1142.0
